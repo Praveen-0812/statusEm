@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Status Drafter | Daily Updates Made Easy</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Status Drafter</h1>
+            <p>Draft your daily updates in seconds.</p>
+        </header>
+
+        <main>
+            <section class="input-section card">
+                <h2>What's the status?</h2>
+                <div class="input-group">
+                    <label for="progress">Progress / Done</label>
+                    <textarea id="progress" placeholder="What did you achieve today?"></textarea>
+                </div>
+                <div class="input-group">
+                    <label for="nextSteps">Next Steps</label>
+                    <textarea id="nextSteps" placeholder="What's on the menu for tomorrow?"></textarea>
+                </div>
+                <div class="input-group">
+                    <label for="blockers">Blockers</label>
+                    <textarea id="blockers" placeholder="Any hurdles in your way? (Type 'None' if clear)"></textarea>
+                </div>
+                <button id="generateBtn" class="primary-btn">Generate Drafts</button>
+            </section>
+
+            <section id="outputSection" class="output-section card hidden">
+                <h2>Your Drafts</h2>
+                
+                <div class="draft-box">
+                    <h3>Slack/Discord Format</h3>
+                    <pre id="slackOutput"></pre>
+                    <button class="copy-btn" data-target="slackOutput">Copy to Clipboard</button>
+                </div>
+
+                <div class="draft-box">
+                    <h3>Email Format</h3>
+                    <pre id="emailOutput"></pre>
+                    <button class="copy-btn" data-target="emailOutput">Copy to Clipboard</button>
+                </div>
+
+                <button id="resetBtn" class="secondary-btn">New Draft</button>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Status Drafter Tool. Built for productivity.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

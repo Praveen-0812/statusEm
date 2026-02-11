@@ -1,0 +1,12 @@
+{
+  "name": "status-drafter-tool",
+  "version": "1.0.0",
+  "description": "A simple status drafting tool using Express and Vanilla JS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
